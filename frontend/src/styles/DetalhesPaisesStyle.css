@@ -1,0 +1,37 @@
+.main{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.esquerda{
+    width: 50%;
+}
+
+.esquerda{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.esquerda img{
+    max-width: 640px;
+    max-height: 426px;
+    height: 100%;
+    width: 100%;
+}
+
+.direita{
+    width: 50%;
+    margin-top: 130px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background-color: rgb(30, 41, 59);
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+    margin-right: 2%;
+}
+
+.direita p {
+    margin-left: 5px;
+}

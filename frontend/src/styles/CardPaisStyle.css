@@ -1,0 +1,30 @@
+.card {
+    background-color: rgb(192, 202, 211);
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    box-shadow: 0px 2px 4px;
+    transition: max-width 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0px 6px 12px;
+    cursor: pointer
+}
+
+.card img{
+    margin: 5px;
+    width: 320px;
+    height: 213px;
+}
+
+.inf {
+    flex: 1;
+    min-width: 200px;
+    margin-left: 20px;
+}

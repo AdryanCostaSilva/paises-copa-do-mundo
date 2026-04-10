@@ -1,0 +1,45 @@
+.header{
+    background-color: rgb(30, 41, 59);
+    padding: 0;
+    flex-direction: row;
+    display: flex;
+    align-items: center;
+    height: 60px;
+}
+
+.search{
+    font-size: 10px;
+    flex: 1;
+    text-align: center;
+}
+
+.search input {
+    height: 40px;
+    width: 40%;
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: none;
+    outline-color: rgb(178, 203, 228);
+}
+
+nav{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  font-size: 20px;
+  border-radius: 8px;
+  padding: 15px 10px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: rgb(129, 173, 217);
+  background-color: rgb(255, 255, 255, 0.1);
+}
